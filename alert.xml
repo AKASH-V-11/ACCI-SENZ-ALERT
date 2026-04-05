@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+    <Say voice="alice" loop="10" volume="loud">🚨 ACCIDENT ALERT!!!! 🚨 ACCIDENT ALERT!!!! 🚨 ACCIDENT ALERT!!!! 🚨</Say>
+    <Pause length="1"/>
+    <Redirect>/alert.xml</Redirect>
+</Response>
